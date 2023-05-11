@@ -1,7 +1,7 @@
-# My menu
-* [Home][home]
-* [Developer manual][dev]
-    - [Setting up the project][setup]
+# Menu
+* ## [Home][home]
+* ## [Developer manual][dev]
+    - ### [Setting up the project][setup]
 
 
 [home]: https://github.com/LordTumnus/weblab/wiki/Home
