@@ -20,7 +20,7 @@ $ npm install
 
 This might take a while. This will install the dependencies (which you can check in the [package.json](https://github.com/LordTumnus/weblab/blob/main/%2Bweblab/source/package.json) file) in a folder called `node_modules`. 
 
-While developing new components you can install more dependencies. You'll probably find the command to install those dependencies in their project source. It should look similar to this
+While developing new components you can install more dependencies. You'll probably find the command to install those dependencies in their Github page. It should look similar to this
 
 ```bash
 # Remember to be inside +weblab/source !
