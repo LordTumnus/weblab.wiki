@@ -1,6 +1,6 @@
 # Menu
-* ## [Home][home]
-* ## [Developer manual][dev]
+* ### [Home][home]
+* ### [Developer manual][dev]
     * [Setting up the project][setup]
     * [General Information][devinfo]
     * Components and Containers
@@ -10,7 +10,7 @@
     * Other
         * [Svelte Components][svelte]
         * [[Styling]]
-* ## User Manual
+* ### [[User Manual]]
 
 
 [home]: https://github.com/LordTumnus/weblab/wiki/Home
